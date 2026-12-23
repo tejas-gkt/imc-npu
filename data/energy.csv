@@ -1,0 +1,9 @@
+name,pj,kind,source
+adc_bit,0.0983,published,"6-bit SAR at 0.59 pJ per conversion in 65 nm, divided by 6 (Table 3 of HCiM, arXiv 2403.13577)"
+shift_add,0.03,published,"8-bit integer add, 45 nm (Horowitz, ISSCC 2014), charged per column conversion"
+row,0.02,assumed,"wordline of 64 cells plus driver at 1 V, per activated row"
+column,0.005,assumed,"bitline: 100 fF x 1 V x 50 mV, per column and evaluation (average current of one conducting cell)"
+gb_word,10,published,"64-bit read of an 8 KB SRAM, 45 nm (Horowitz, ISSCC 2014); one bank of the global buffer is 8 KB"
+pb_lane,3.75,estimated,"24-bit read and write of an 8 KB SRAM scaled by width: 2 x 10 pJ x 24 / 64 = 7.5, halved for a 384-bit wide access"
+dram_word,1300,published,"64-bit DRAM access, lower bound (Horowitz, ISSCC 2014)"
+mac_digital,0.23,published,"reference only: 8-bit multiply 0.2 pJ and 8-bit add 0.03 pJ, 45 nm (Horowitz, ISSCC 2014)"

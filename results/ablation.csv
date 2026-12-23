@@ -1,0 +1,7 @@
+configuration,resnet,mlp,resnet_slowdown,mlp_slowdown
+all optimisations,27032,3673,1.0,1.0
+one weight context,27840,3673,1.03,1.0
+layers one after another,28346,3733,1.05,1.02
+static block-to-tile mapping,59537,3673,2.2,1.0
+no strip-size search,61767,3673,2.28,1.0
+none,62884,3733,2.33,1.02

@@ -1,0 +1,223 @@
+
+14. Printing statistics.
+
+=== $paramod\dispatcher\NT=s32'00000000000000000000000000000010 ===
+
+   Number of wires:               2558
+   Number of wire bits:           7942
+   Number of public wires:          80
+   Number of public wire bits:    5356
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5742
+     $_ANDNOT_                     445
+     $_AND_                         16
+     $_DFFE_PP_                   2624
+     $_MUX_                       1984
+     $_NAND_                        76
+     $_NOR_                          2
+     $_NOT_                         55
+     $_ORNOT_                       36
+     $_OR_                         182
+     $_SDFFE_PP0P_                  72
+     $_SDFF_PN0_                     1
+     $_SDFF_PP0_                    21
+     $_XNOR_                        13
+     $_XOR_                        215
+
+=== $paramod\global_buffer\N=s32'00000000000000000000000000000100 ===
+
+   Number of wires:               2440
+   Number of wire bits:           3558
+   Number of public wires:          40
+   Number of public wire bits:    1158
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2992
+     $_ANDNOT_                    1104
+     $_DFF_P_                        8
+     $_MUX_                       1224
+     $_NAND_                        17
+     $_NOR_                          4
+     $_NOT_                         28
+     $_ORNOT_                       26
+     $_OR_                         561
+     $_SDFFE_PN0P_                   8
+     $_XNOR_                         4
+     $_XOR_                          4
+     sram_1rw                        4
+
+=== $paramod\load_unit\NT=s32'00000000000000000000000000000010 ===
+
+   Number of wires:                215
+   Number of wire bits:            794
+   Number of public wires:          23
+   Number of public wire bits:     574
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                293
+     $_ANDNOT_                      49
+     $_AND_                         23
+     $_DFFE_PP_                     39
+     $_NAND_                        19
+     $_NOR_                         21
+     $_NOT_                          3
+     $_ORNOT_                       12
+     $_OR_                          28
+     $_SDFFCE_PP0P_                 16
+     $_SDFF_PN0_                     1
+     $_SDFF_PP0_                     1
+     $_XNOR_                        22
+     $_XOR_                         59
+
+=== $paramod\psum_buffer\N=s32'00000000000000000000000000000011 ===
+
+   Number of wires:              11529
+   Number of wire bits:          15276
+   Number of public wires:          24
+   Number of public wire bits:    3388
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              13325
+     $_ANDNOT_                    2838
+     $_AND_                        402
+     $_DFFE_PP_                    395
+     $_MUX_                       3739
+     $_NAND_                       103
+     $_NOR_                        227
+     $_NOT_                       1460
+     $_ORNOT_                      575
+     $_OR_                        1901
+     $_SDFFCE_PN0P_                384
+     $_SDFFE_PN0P_                 258
+     $_SDFF_PN0_                     1
+     $_XNOR_                       434
+     $_XOR_                        607
+     sram_1r1w                       1
+
+=== imc_npu_top ===
+
+   Number of wires:                663
+   Number of wire bits:           5477
+   Number of public wires:          55
+   Number of public wire bits:    3834
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1235
+     $_ANDNOT_                     170
+     $_AND_                        132
+     $_NAND_                       145
+     $_NOR_                          3
+     $_NOT_                          3
+     $_ORNOT_                        6
+     $_OR_                         111
+     $_SDFFE_PP0P_                 320
+     $_XNOR_                        48
+     $_XOR_                        289
+     $paramod\dispatcher\NT=s32'00000000000000000000000000000010      1
+     $paramod\global_buffer\N=s32'00000000000000000000000000000100      1
+     $paramod\load_unit\NT=s32'00000000000000000000000000000010      1
+     $paramod\psum_buffer\N=s32'00000000000000000000000000000011      1
+     imc_tile                        2
+     sram_1r1w                       1
+     vector_unit                     1
+
+=== imc_tile ===
+
+   Number of wires:               9441
+   Number of wire bits:          13284
+   Number of public wires:         106
+   Number of public wire bits:    3837
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              12413
+     $_ANDNOT_                    1668
+     $_AND_                        116
+     $_DFFE_PP_                   2956
+     $_MUX_                       3246
+     $_NAND_                       122
+     $_NOR_                        567
+     $_NOT_                        724
+     $_ORNOT_                      306
+     $_OR_                         917
+     $_SDFFCE_PP0P_                 40
+     $_SDFFE_PN0P_                  12
+     $_SDFFE_PP0P_                   1
+     $_SDFF_PN0_                     5
+     $_XNOR_                       307
+     $_XOR_                       1425
+     imc_macro                       1
+
+=== vector_unit ===
+
+   Number of wires:              96558
+   Number of wire bits:         125441
+   Number of public wires:         602
+   Number of public wire bits:   24081
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             119395
+     $_ANDNOT_                   20296
+     $_AND_                        718
+     $_DFFE_PP_                  22347
+     $_DFF_P_                        6
+     $_MUX_                      25034
+     $_NAND_                      2442
+     $_NOR_                       9027
+     $_NOT_                      10520
+     $_ORNOT_                     1090
+     $_OR_                        8822
+     $_SDFFCE_PP0P_                 29
+     $_SDFFE_PN0P_                   9
+     $_SDFF_PN0_                    12
+     $_SDFF_PP0_                     4
+     $_XNOR_                      6174
+     $_XOR_                      12865
+
+=== design hierarchy ===
+
+   imc_npu_top                       1
+     $paramod\dispatcher\NT=s32'00000000000000000000000000000010      1
+     $paramod\global_buffer\N=s32'00000000000000000000000000000100      1
+     $paramod\load_unit\NT=s32'00000000000000000000000000000010      1
+     $paramod\psum_buffer\N=s32'00000000000000000000000000000011      1
+     imc_tile                        2
+     vector_unit                     1
+
+   Number of wires:             132845
+   Number of wire bits:         185056
+   Number of public wires:        1036
+   Number of public wire bits:   46065
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             167801
+     $_ANDNOT_                   28238
+     $_AND_                       1523
+     $_DFFE_PP_                  31317
+     $_DFF_P_                       14
+     $_MUX_                      38473
+     $_NAND_                      3046
+     $_NOR_                      10418
+     $_NOT_                      13517
+     $_ORNOT_                     2357
+     $_OR_                       13439
+     $_SDFFCE_PN0P_                384
+     $_SDFFCE_PP0P_                125
+     $_SDFFE_PN0P_                 299
+     $_SDFFE_PP0P_                 394
+     $_SDFF_PN0_                    25
+     $_SDFF_PP0_                    26
+     $_XNOR_                      7309
+     $_XOR_                      16889
+     imc_macro                       2
+     sram_1r1w                       2
+     sram_1rw                        4
+

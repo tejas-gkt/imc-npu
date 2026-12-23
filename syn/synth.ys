@@ -1,0 +1,8 @@
+# Generic-cell synthesis of the digital part with two tiles.
+# The IMC macros and SRAMs are black boxes.
+read_verilog -sv -Irtl rtl/dispatcher.sv rtl/global_buffer.sv rtl/imc_tile.sv rtl/psum_buffer.sv rtl/vector_unit.sv rtl/load_unit.sv rtl/imc_npu_top.sv
+read_verilog -sv -lib rtl/imc_macro.sv rtl/srams.sv
+hierarchy -check -top imc_npu_top -chparam NT 2
+synth -top imc_npu_top
+check -assert
+tee -q -o results/synth_stats.txt stat
